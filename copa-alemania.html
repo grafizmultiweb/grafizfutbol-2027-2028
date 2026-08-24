@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title> Grafiz Futbol - DFB-Pokal 2026-2027 </title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="img/icono.png" rel="icon"> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+</head>
+ 
+
+<body>
+
+  <!-------------------------------------- MENU  -------------------------------------->
+
+ <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="https://grafizmultiweb.github.io/grafizfutbol/index.html">
+            <img src="img/icono.png" alt="wikilogo" > 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    EXPLORA
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/index.html">Inicio</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/portadas.html">Portadas</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/blog.html">Blog</a></li>
+                </ul>
+            </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        LIGAS
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-esp.html">La Liga</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ale.html">Bundesliga</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ing.html">Premier League</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-fra.html">Ligue 1</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ita.html">Serie A</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-uefa.html">Ligas UEFA</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga.conmebol.html">Ligas CONMEBOL</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-concacaf.html">Ligas CONCACAF</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-afc.html">Ligas AFC</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-caf.html">Ligas CAF</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ofc.html">Ligas OFC</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    COPAS
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-esp.html">Copa del Rey</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ale.html">DFB Pokal</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ing.html">FA CUP</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ing-2.html">Carabao Cup</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-fra.html">Coupé de France</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ita.html">Coppa Italia</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-uefa.html">Copas UEFA</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-conmebol.html">Copas CONMEBOL</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-concacaf.html">Copas CONCACAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-afc.html">Copas AFC</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-caf.html">Copas CAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ofc.html">Copas OFC</a></li>
+                  </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    SUPERCOPAS
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-esp.html">Super Copa ESP</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ale.html">Super Copa ALE</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ing.html">Super Copa ING</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-fra.html">Super Copa FRA</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ita.html">Super Copa ITA</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-uefa.html">Super Copa UEFA</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-conmebol.html">Super Copa CONMEBOL</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-concacaf.html">Super Copa CONCACAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-afc.html">Super Copa AFC</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-caf.html">Super Copa CAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ofc.html">Super Copa OFC</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    INTERNACIONAL
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-league.html">Champions League</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/europa-league.html">Europa League</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/conference-league.html">Conference League</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-europa.html">Super Copa Europa</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/libertadores.html">Libertadores</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-concacaf.html">Champions CONCACAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-afc.html">Champions AFC</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-caf.html">Champions CAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-ofc.html">Champions OFC</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/mundial-clubes.html">Mundial de Clubes</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-intercontinental.html">Copa Intercontinental </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-grobal-naciones.html">Copa Grobal Naciones</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    SELECCIÓN
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eurocopa.html">Eurocopa </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/nations-league.html">Nations League UEFA </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-america.html">Copa America </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-oro.html">Copa Oro  </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-africana-naciones.html">Copa Africana Naciones</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-asiatica.html">Copa Asiatica </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-oceania.html">Copa OFC </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eliminatorias-mundial.html">Copa Mundial </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eliminatorias-mundial.html">Eliminatorias Mundial </a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Otros...
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/temporadas.html">TEMPORADAS </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/premios.html">PREMIOS </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/fichajes.html">FICHAJES </a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/uniformes.html">UNIFORMES</a></li>
+                </ul>
+              </li>
+  
+            </ul>
+            <form class="d-flex" role="search" id="searchForm">
+              <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Buscar">
+              <button class="btn btn-outline-success" type="button" onclick="redirectToPage()">Buscar</button>
+          </form>
+          <script>
+            function redirectToPage() {
+                window.location.href = 'https://grafizmultiweb.github.io/grafizfutbol/buscador.html';
+            }
+            document.getElementById('searchForm').addEventListener('click', function() {
+                window.location.href = 'https://grafizmultiweb.github.io/grafizfutbol/buscador.html';
+            });
+        </script>
+        </div>
+    </div>
+   </nav> <br>
+
+  <div class="fondo">
+
+    <!-------------------------------------- FONDO  -------------------------------------->
+
+    <div class="layout-wrapper">
+
+        <!-------------------------------------- CONTENIDO-TABLA -------------------------------------->
+        <div class="tabla-container1">
+            <div class="bloque-title">DFB-Pokal 2026-2027</div>
+      
+            <img class="imagen-superior" src="https://i.ibb.co/rKj7nfQj/copa-alemania-2026-2027.png" alt="imagen">
+  
+            <div class="bloque-title">Datos</div>
+            <div class="fila">
+              <span>Sede</span>
+              <span>
+                <img class="mini-img" src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                Alemania
+              </span>
+            </div>
+            <div class="fila">
+              <span>Asociación</span>
+              <span>
+                <img class="mini-img" src="https://i.postimg.cc/XJZx0mFw/uefa.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                UEFA
+              </span>
+            </div>
+            <div class="fila"><span>Fecha</span><span> 28 Septiembre 2026 <br> 20 Abril 2027  </span></div>
+            <div class="fila">
+                <span>Def. título</span>
+                <span>
+                  <img class="mini-img" src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  Bayern Munich
+                </span>
+            </div>
+            <div class="bloque-title">Palmarés</div>
+            <div class="fila">
+                <span>Campeón</span>
+                <span>
+                  <img class="mini-img" src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx
+                </span>
+            </div>
+            <div class="fila">
+                <span>Subcampeón</span>
+                <span>
+                  <img class="mini-img" src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx
+                </span>
+            </div>
+            <div class="fila">
+                <span>Semifinalistas</span>
+                <span>
+                  <img class="mini-img" src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx <br>
+                  <img class="mini-img" src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx
+                </span>
+            </div>
+            <div class="fila">
+                <span>Balón de Oro</span>
+                <span>
+                  <img class="mini-img" src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx <br>
+                  <img class="mini-img" src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx 
+                </span>
+            </div>
+            <div class="fila">
+                <span>2</span>
+                <span>
+                  <img class="mini-img" src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx <br>
+                  <img class="mini-img" src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx 
+                </span>
+            </div>
+            <div class="fila">
+                <span>3</span>
+                <span>
+                  <img class="mini-img" src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx <br>
+                  <img class="mini-img" src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx 
+                </span>
+            </div>
+            <div class="fila">
+                <span>Bota de Oro</span>
+                <span>
+                  <img class="mini-img" src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx ( xx G.)⚽<br>
+                  <img class="mini-img" src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx 
+                </span>
+            </div>
+            <div class="fila">
+                <span>Guante de Oro</span>
+                <span>
+                  <img class="mini-img" src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx <br>
+                  <img class="mini-img" src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                  xxxxxx 
+                </span>
+            </div>
+  
+        </div>
+      
+        <!-------------------------------------- CONTENIDO 01 -------------------------------------->
+
+        <div class="contenido-derecha"> <br>
+
+          <!-------------------------------------- Texto-1 -------------------------------------->
+          <div class="text-1">
+
+            <div class="ficha-titulo">
+              <h2>
+                <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+                <span>  Sistema de competición </span>
+                <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+              </h2>
+            </div>
+
+            <main class="solo-texto">
+              <header class="st-header">
+                <p class="st-lead"> La DFB-Pokal es una competición por eliminación directa que reúne a clubes de todas las divisiones del fútbol alemán, desde la Bundesliga hasta equipos amateurs clasificados a través de las copas regionales. Todas las rondas se disputan a un solo partido, jugándose generalmente en el estadio del equipo de menor categoría para incentivar la competitividad y las sorpresas. En caso de empate, el encuentro se define con prórroga y, si es necesario, tanda de penales. La final se celebra en el Estadio Olímpico de Berlín, convirtiéndose en uno de los eventos más importantes del fútbol alemán. </p>
+              </header>
+            </main>
+
+            <main class="solo-texto">
+                <header class="st-header">
+                  <p class="st-lead"> El sistema de competición de la DFB-Pokal es por eliminación directa: <br>
+
+                    ✅Primera Ronda: participan 64 equipos entre clubes de Bundesliga, 2. Bundesliga y equipos clasificados de categorías inferiores y copas regionales. <br>
+
+                    ✅Segunda Ronda: quedan 32 equipos. <br>
+
+                    ✅Octavos de final: 16 equipos. <br>
+
+                    ✅Cuartos de final: 8 equipos. <br>
+
+                    ✅Semifinales: 4 equipos. <br>
+
+                    ✅Final: 2 equipos (a partido único en el Estadio Olímpico de Berlín). <br>
+                </header>
+              </main>
+
+          </div> <br>
+
+          
+         <!-------------------------------------- imagen estadio -------------------------------------->
+
+         <div class="ficha-titulo">
+            <h2>
+              <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+              <span> Estadio Partido Final </span>
+              <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+            </h2>
+          </div>
+
+          <link rel="stylesheet" href="mini-tile.css">
+          <div class="fp-mini-tile" role="figure" aria-labelledby="fp-mini-caption-1">
+            <a class="fp-mini-tile__link" href="#" aria-label="Abrir detalle">
+              <figure class="fp-mini-tile__figure">
+                <div class="fp-mini-tile__img-wrap">
+                  <img
+                    class="fp-mini-tile__img"
+                    src="https://i.ibb.co/Jw3P2TTD/alemania-bayarena.png"
+                    alt="Ilustración abstracta"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption class="fp-mini-tile__caption" id="fp-mini-caption-1">
+                    BayArena
+                </figcaption>
+              </figure>
+            </a>
+          </div>
+
+          
+        </div>
+    </div> <br><br>
+
+
+     <!-------------------------------------- cuadro-final  -------------------------------------->
+
+  <div class="ficha-titulo1">
+    <h2>
+      <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+      <span> Cuadro Resultados </span>
+      <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+    </h2>
+  </div>
+
+  <div class="ficha-titulo">
+    <h2>
+      <span> SEGUNDA RONDA </span>
+    </h2>
+  </div>
+
+  <div class="copaGrid-container">
+    <div class="copaGrid-round">
+
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/Cpt0FMHv/alemania-augsburgo.png" alt=""> Augsburg </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/2747MffG/alemania-paderborn07.png" alt=""> Paderborn 07  </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/TD1xwZGq/alemania-kaiserslautern.png" alt=""> Kaiserslautern </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/B2RxXp91/alemania-wolfburgo.png" alt=""> Wolfburgo </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/RpnZ6cXJ/alemania-bayerleverkusen.png" alt=""> Bayer Leverkusen </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/MDcNxMCr/alemania-mainz05.png" alt=""> Mainz 05 </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/rfXxQGQV/alemania-bochum.png" alt=""> Bochum </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/2YW8rvby/alemania-wederbremen.png" alt=""> Weder Bremen </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" alt=""> Bayern Munich  </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/zhfG1sVm/alemania-colonia.png" alt=""> Colonia </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/wXx0TmF/alemania-eintrachtbrunswick.png" alt=""> Eintracht Brunswick </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/pvpRccXh/alemania-magdeburgo.png" alt=""> Magdeburgo </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/79fPjbN/alemania-unionberlin.png" alt=""> Union Berlin </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/wrQ64FMg/alemania-borussiamonchengladbach.png" alt=""> Monchengladbach </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/tP1Tp6wN/alemania-heidenheim.png" alt=""> Heidenheim </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/wZ7KfPnR/alemania-stuttgart.png" alt=""> Stuttgart </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/nq4Dh3fK/alemania-greutherfurth.png" alt=""> Greuther Fürth </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/q30h4QV5/alemania-fortunadusseldorf.png" alt=""> Fortuna Düsseldorf </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/N6sFrPZP/alemania-bvb.png" alt=""> Borussia Dortmund </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/qYMdXJTY/alemania-schalke04.png" alt=""> Schalke 04 </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/tTgvm3Rr/alemania-leipzig.png" alt=""> RB Leipzig </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/wNQHF1t5/alemania-eintrachtfrankfurt.png" alt=""> Eintracht Fráncfort </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/84YQrzhb/alemania-holsteinkiel.png" alt=""> Hosteinkiel </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/GgL8vvk/alemania-hannover96.png" alt=""> Hannover 96 </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/fdGfPVRr/alemania-friburgo.png" alt=""> Friburgo </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/HDpXwDKL/alemania-darmstadt.png" alt=""> Darmstadt 98 </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/XZD4K25X/alemania-nuremberg.png" alt=""> Núremberg  </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/kV5PXbyV/alemania-hamburgo.png" alt=""> Hamburgo </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/8LJx197V/alemania-sanpauli.png" alt=""> San Pauli </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/wr3byY88/alemania-herthaberlin.png" alt=""> Hertha Berlin </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaGrid-match">
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/qLjhhspg/alemania-hoffenheim.png" alt=""> Hoffenheim </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+        <div class="copaGrid-team">
+          <span><img src="https://i.ibb.co/4Z0R5fMg/alemania-arminiabielefeld.png" alt=""> Arminia Bielefeld </span>
+          <span class="copaGrid-score"> xx </span>
+        </div>
+      </div>
+  
+    </div>
+  </div>
+
+  <div class="copaBrackets-container">
+    <!-- 1/8 de Final -->
+    <div class="copaBrackets-round">
+      <h3>1/8 de Final</h3>
+  
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+    </div>
+    
+  
+    <!-- 1/4 de Final -->
+    <div class="copaBrackets-round">
+      <h3>1/4 de Final</h3>
+  
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+
+    </div>
+  
+    <!-- Semifinal -->
+    <div class="copaBrackets-round">
+      <h3>Semifinal</h3>
+  
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div>
+
+    </div>
+  
+    <!-- Final -->
+    <div class="copaBrackets-round">
+      <h3>Final</h3>
+  
+      <div class="copaBrackets-match">
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+        <div class="copaBrackets-team">
+          <span><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt=""> xxxxxx </span>
+          <span class="copaBrackets-score"> xx </span>
+        </div>
+      </div> <br>
+
+    </div>
+  </div> <br>
+    
+    <!-------------------------------------- Acordeon-01 -------------------------------------->
+
+    <div class="Acordeon">
+      <div class="accordion-container">
+    
+        <!-- Acordeón 1 -->
+        <div class="accordion">
+          <button class="accordion-header">
+            Octavos de Final <span class="icon">+</span>
+          </button>
+          <div class="accordion-content">
+            <div class="marcadorbox">
+
+              <div class="marcadores">
+
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+            
+              </div><br>
+            </div>
+            
+          </div>
+        </div>
+    
+        <!-- Acordeón 1 -->
+        <div class="accordion">
+          <button class="accordion-header">
+            Cuartos de Final <span class="icon">+</span>
+          </button>
+          <div class="accordion-content">
+            <div class="marcadorbox">
+
+              <div class="marcadores">
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+            
+              </div><br>
+            </div>
+            
+          </div>
+        </div>
+        <div class="accordion">
+          <button class="accordion-header">
+            Semifinal <span class="icon">+</span>
+          </button>
+          <div class="accordion-content">
+            <div class="marcadorbox">
+
+              <div class="marcadores">
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+                <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                    <h3> xxxxx </h3>
+                  </div>
+                  <div class="marcador">
+                    <span class="goles"> - </span>
+                    <span class="vs">VS</span>
+                    <span class="goles"> - </span>
+                  </div>
+                  <div class="equipo">
+                    <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                    <h3> xxxxx </h3>
+                  </div>
+                </div>
+                
+            
+              </div><br>
+            </div>
+            
+          </div>
+        </div>
+        <!-- Acordeón 1 -->
+        <div class="accordion">
+            <button class="accordion-header">
+              Final <span class="icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="marcadorbox">
+  
+                <div class="marcadores">
+                  <div class="partido" style="background-image: url('https://i.ibb.co/3TFd5W1/campo.jpg');">
+                    <div class="equipo">
+                      <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Real Madrid">
+                      <h3> xxxxx </h3>
+                    </div>
+                    <div class="marcador">
+                      <span class="goles"> - </span>
+                      <span class="vs">VS</span>
+                      <span class="goles"> - </span>
+                    </div>
+                    <div class="equipo">
+                      <img src="https://i.ibb.co/zYbYgz8/uniforme-01.png" alt="Atlético">
+                      <h3> xxxxx </h3>
+                    </div>
+                  </div>
+  
+                </div><br>
+              </div>
+              
+            </div>
+          </div>
+    
+      </div>
+    </div> <br><br>
+
+    <!-------------------------------------- TablaGoleadores -------------------------------------->
+
+
+    <div class="ficha-titulo1">
+        <h2>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+          <span>TablaGoleadores</span>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+        </h2> <img src="img/fondo" alt="">
+      </div>
+  
+      <div class="TablaGoleadoree">
+  
+        <div class="tabla-container">
+          <table class="tabla-goleadores">
+            <thead>
+              <tr>
+                <th>Pos.</th>
+                <th>Jugador</th>
+                <th>Equipo</th>
+                <th>Goles</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td> xx </td>
+                <td><img src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="FR" class="bandera"> xxxx </td>
+                <td><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="x" class="escudo"> xxxx </td>
+                <td> 0 </td>
+              </tr>
+              <tr>
+                <td> xx </td>
+                <td><img src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="FR" class="bandera"> xxxx </td>
+                <td><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="x" class="escudo"> xxxx </td>
+                <td> 0 </td>
+              </tr>
+              <tr>
+                <td> xx </td>
+                <td><img src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="FR" class="bandera"> xxxx </td>
+                <td><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="x" class="escudo"> xxxx </td>
+                <td> 0 </td>
+              </tr>
+              <tr>
+                <td> xx </td>
+                <td><img src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="FR" class="bandera"> xxxx </td>
+                <td><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="x" class="escudo"> xxxx </td>
+                <td> 0 </td>
+              </tr>
+              <tr>
+                <td> xx </td>
+                <td><img src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="FR" class="bandera"> xxxx </td>
+                <td><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="x" class="escudo"> xxxx </td>
+                <td> 0 </td>
+              </tr>
+              <tr>
+                <td> xx </td>
+                <td><img src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="FR" class="bandera"> xxxx </td>
+                <td><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="x" class="escudo"> xxxx </td>
+                <td> 0 </td>
+              </tr>
+              <tr>
+                <td> xx </td>
+                <td><img src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="FR" class="bandera"> xxxx </td>
+                <td><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="x" class="escudo"> xxxx </td>
+                <td> 0 </td>
+              </tr>
+              <tr>
+                <td> xx </td>
+                <td><img src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="FR" class="bandera"> xxxx </td>
+                <td><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="x" class="escudo"> xxxx </td>
+                <td> 0 </td>
+              </tr>
+              <tr>
+                <td> xx </td>
+                <td><img src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="FR" class="bandera"> xxxx </td>
+                <td><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="x" class="escudo"> xxxx </td>
+                <td> 0 </td>
+              </tr>
+              <tr>
+                <td> xx </td>
+                <td><img src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="FR" class="bandera"> xxxx </td>
+                <td><img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="x" class="escudo"> xxxx </td>
+                <td> 0 </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+  
+    </div> <br>
+
+  <!-------------------------------------- trofeo-campeon  -------------------------------------->
+
+
+  <div class="ficha-titulo1">
+    <h2>
+      <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+      <span> Campeón </span>
+      <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+    </h2>
+  </div>
+
+  <div class="palmares-container-rrr">
+    <div class="palmares-titulo-rrr">
+      <h4> xxxxxxxx </h4>
+    </div>
+    <div class="palmares-imagen-rrr">
+      <img src="https://i.ibb.co/1Cz454W/escudo-04.png" alt="Escudo Campeón">
+    </div>
+    <div class="palmares-texto-rrr">
+      <p><span class="palmares-estrella-rrr"> ⭐ xx </span> </p>
+    </div>
+  </div> <br><br>
+
+  <!-------------------------------------- buscador-01-club  -------------------------------------->
+
+  <div class="ficha-titulo1">
+    <h2>
+      <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+      <span> Seleccionar Equipo </span>
+      <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+    </h2>
+  </div>
+
+  <div class="fifa-box">
+  
+    <!-- Asociación -->
+    <div class="fifa-section">
+      <button class="fifa-arrow" onclick="changeAssociation(-1)">⬅</button>
+      <img id="fifa-association-img" src="" alt="Asociación" class="fifa-image">
+      <button class="fifa-arrow" onclick="changeAssociation(1)">➡</button>
+    </div>
+    <p id="fifa-association-name" class="fifa-title"></p>
+    <!-- País -->
+    <div class="fifa-section">
+      <button class="fifa-arrow" onclick="changeCountry(-1)">⬅</button>
+      <img id="fifa-country-img" src="" alt="País" class="fifa-image">
+      <button class="fifa-arrow" onclick="changeCountry(1)">➡</button>
+    </div>
+    <p id="fifa-country-name" class="fifa-title"></p>
+    <!-- Club -->
+    <div class="fifa-section">
+      <button class="fifa-arrow" onclick="changeClub(-1)">⬅</button>
+      <img id="fifa-club-img" src="" alt="Club" class="fifa-image-club">
+      <button class="fifa-arrow" onclick="changeClub(1)">➡</button>
+    </div>
+    <p id="fifa-club-name" class="fifa-title"></p>
+    <!-- Botón seleccionar -->
+    <a id="fifa-select-btn" href="#" class="fifa-button" target="_blank">Escoger</a>
+
+  </div>
+
+  <!-------------------------------------- enlaces-externos  -------------------------------------->
+
+  <div class="ficha-titulo1">
+    <h2>
+      <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+      <span> Enlaces Externos </span>
+      <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+    </h2>
+  </div>
+
+  <section class="hxv-galeria-container">
+    <div class="hxv-galeria-box">
+
+      <div class="hxv-card">
+        <img src="https://i.ibb.co/FLQWw7XG/copa-alemania-2025-2026.png" alt="Imagen sin enlace" class="hxv-img">
+        <p class="hxv-texto"> 2025-2026 </p>
+      </div>
+
+      <div class="hxv-card">
+        <img src="https://i.ibb.co/rKj7nfQj/copa-alemania-2026-2027.png" alt="Imagen sin enlace" class="hxv-img">
+        <p class="hxv-texto"> 2026-2027 </p>
+      </div>
+
+      <div class="hxv-card">
+        <a href="index.html" class="hxv-enlace">
+          <img src="https://i.ibb.co/gZ65DJQ0/copa-alemania-2027-2028.png" alt="Imagen 3" class="hxv-img">
+          <p class="hxv-texto"> 2027-2028 </p>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-------------------------------------- FOOTER  -------------------------------------->
+
+  <footer class="galaxy-footer">
+    <!-- Franja superior -->
+    <div class="gf-top-banner">
+      <a href="https://grafizmultiweb.github.io/wiki-grafiz/" class="gf-logo-link">
+        <img src="https://i.ibb.co/VWW634q7/grafiz-wikigrafiz-logo.png" alt="Wiki Fútbol" class="gf-logo">
+      </a>
+    </div>
+  
+    <!-- Contenido principal -->
+    <div class="gf-main">
+      
+      <!-- Logo + Descripción -->
+      <div class="gf-section gf-about">
+        <img src="img/icono.png" alt="logo" class="gf-logo"> <br>
+        <p class="gf-text">
+          Bienvenido a Grafiz Fútbol, un espacio donde encontrarás ilustraciones personalizadas de equipos, junto con información detallada, estadísticas y noticias. Todo del fútbol reunido en un solo lugar.
+        </p>
+      </div>
+  
+
+      <!-- Enlaces útiles -->
+      <div class="gf-section gf-links">
+        <h3 class="gf-title">Explora</h3>
+        <ul>
+          <li><a href="#" class="gf-link">Inicio</a></li>
+          <li><a href="https://grafizmultiweb.github.io/wiki-grafiz/sobre-nosotros.html" class="gf-link">Sobre Nosotros</a></li>
+          <li><a href="https://grafizmultiweb.github.io/grafiz-multiweb/servicios.html" class="gf-link">Servicios</a></li>
+          <li><a href="https://grafizmultiweb.github.io/MiPortafolio-FelipePulido/" class="gf-link">Portafolio</a></li>
+          <li><a href="https://w.app/1hp6qi" class="gf-link">Contacto</a></li>
+        </ul>
+      </div>
+  
+      <!-- Proyectos recientes -->
+      <div class="gf-section gf-projects">
+        <h3 class="gf-title">Canales</h3>
+        <a href="https://grafizmultiweb.github.io/grafiz-multiweb/" class="gf-project">
+          <img src="https://i.ibb.co/6RhNnbF6/grafiz-logo.png" alt="p1" class="gf-thumb">
+          <span>Grafiz MultiWeb</span>
+        </a>
+        <a href="https://grafizmultiweb.github.io/grafizfutbol/" class="gf-project">
+          <img src="https://i.ibb.co/9HbBxjym/grafiz-grafizfutbol-logo.png" alt="p2" class="gf-thumb">
+          <span>Grafiz Futbol</span>
+        </a>
+        <a href="https://grafizmultiweb.github.io/grafizcomics/" class="gf-project">
+          <img src="https://i.ibb.co/0yrmDskn/grafiz-grafizcomics-logo.png" alt="p3" class="gf-thumb">
+          <span>Grafiz Comics</span>
+        </a>
+      </div>
+    </div>
+
+  
+    <!-- Redes sociales --> 
+    <div class="gf-social">
+      <a href="https://www.instagram.com/grafi_z?igsh=MTFzcHhmY3doZWUzOQ==" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/9kp24fX4/icono-instagram.png" alt="Instagram">
+      </a>
+      <a href="https://www.facebook.com/share/1EpBCpL2F2/" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/67rtSF2w/icono-facebook.png" alt="Facebook">
+      </a>
+      <a href="https://w.app/1hp6qi" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/KxsKNTkB/icono-whatsapp.png" alt="Whatsapp">
+      </a>
+      <a href="https://www.youtube.com/channel/UC_Tm_gXBYH-zNnCLjwzZ-Nw" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/dwsq4byt/icono-youtube.png" alt="YouTube">
+      </a>
+      <a href="https://www.behance.net/felipepulido4" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/DDC1kvJB/icono-behance.png" alt="Behance">
+      </a>
+      <a href="https://www.linkedin.com/in/felipe-pulido-12807a339?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/Q7Y2J1Yt/icono-linkedin.png" alt="LinkedIn">
+      </a>
+    </div>
+  
+    <!-- Derechos -->
+    <div class="gf-bottom-bar">
+      <p>© 2025 Todos los derechos reservados Grafiz MultiWeb | Felipe Pulido </p>
+    </div>
+  </footer>
+
+
+<script src="Javascript/script.js"></script>
+</body>
+</html>
